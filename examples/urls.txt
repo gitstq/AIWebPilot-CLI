@@ -1,0 +1,5 @@
+# AIWebPilot-CLI 批量处理示例URL列表
+# 每行一个URL，以#开头的行为注释
+
+https://httpbin.org/html
+https://httpbin.org/forms/post
